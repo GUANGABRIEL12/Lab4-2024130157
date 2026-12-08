@@ -15,7 +15,7 @@ public class L2024130157_13_Test {
     public void testMixedColors() {
         int[] nums = {2, 0, 2, 1, 1, 0};
         new Solution().sortColors(nums);
-        assertArrayEquals(new int[]{0, 0, 1, 1, 1, 2}, nums);
+        assertArrayEquals(new int[]{0, 0, 1, 1, 2, 2}, nums);
     }
 
     // 测试目的：验证三种颜色各出现一次
